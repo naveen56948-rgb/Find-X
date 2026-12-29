@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url("./FindX\ Campus\ Discovery\ Banner.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+            background-attachment: scroll;   
+        }
+        .div.container h2 {
+            position: absolute;
+            top: 500px;
+            left: 1000px;
+            right: 200px;
+            text-align: center;
+            margin-bottom: 24px;
+        }
+        .login-box {
+            position: absolute;
+            top: 50%;
+            left: 75%;
+            transform: translate(-50%, -50%);
+        }
+        .button{
+            border-style: solid;
+            border-color: black;
+            background-color: rgb(169, 226, 240);
+        }
+        .button:hover{
+            background-color: bisque;
+        }
+        input:hover{
+            background-color: rgb(132, 188, 235);
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <
+    <div class="container">
+        <div class="login-box">
+            <h1>
+                WelcomeBack !
+            </h1>
+            <!-- Your form fields go here -->
+            <hr>
+            <h3>Create your FindX account</h3>
+        <p>
+        <main>
+            <section id="SignIn">
+                
+                    <BR><BR>
+                    <label for="first">First Name :</label><br>
+                    <input type="text" id="first" name="name" placeholder="e.g Peter" autofocus required><br><br>
+                    <label for="last">Last Name :</label><br>
+                    <input type="text" id="last" name="last" placeholder="e.g Parker" autofocus required><br><br>
+                    <label for="mobile">Mobile Number :</label><br>
+                    <input type="tel" id="mobile" name="mobile" pattern="[6-9][0-9]{9}" autofocus required><br><br>
+                    <label for="email">Email Id :</label><br>
+                    <input type="text" id="email" name="email"><br><br>
+                    <label for="OTP">OTP :</label><br>
+                    <input type="text" id="otp" name="otp" required pattern="[1-5][0-9]"><br><br>
+                    <label for="password">Create password :</label><br>
+                    <input type="password" id="password" name="password" required minlength="8" maxlength="20"
+                        pattern="[A-Za-z0-9_]+" required> <br><br>
+                    <label for="Confirm">Confirm password :</label><br>
+                    <input type="password" id="Confirm" name="password" required minlength="8" maxlength="20"
+                        pattern="[A-Za-z0-9_]+" required> <br><br><br>
+                    <button type="submit" class="button">Submit</button>
+                    </section>
+                    </main>
+                    </p>
+                
+            </div>
+            </div>
+        </form>
+    </body>
+    </html>
